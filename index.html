@@ -5,28 +5,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Резюме Алексея Филоненко — начинающий Bitrix-разработчик, вёрстка, PHP, JavaScript."
+      content="Резюме Алексея Филоненко — Bitrix и веб-разработчик: PHP, 1С-Битрикс, Python, HTML, CSS, JavaScript."
     />
-    <meta property="og:title" content="Алексей Филоненко — Bitrix-разработчик" />
+    <link rel="canonical" href="https://alexfilonenko88.github.io/My-resume/" />
+    <meta property="og:title" content="Алексей Филоненко — Bitrix / веб-разработчик" />
     <meta
       property="og:description"
-      content="Резюме: Bitrix, PHP, HTML, CSS, JavaScript. Учебные и командные проекты."
+      content="Bitrix, PHP, Python, Django, FastAPI. Учебные и pet-проекты с адаптивной вёрсткой и backend."
     />
     <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="ru_RU" />
     <meta property="og:url" content="https://alexfilonenko88.github.io/My-resume/" />
     <meta
       property="og:image"
       content="https://alexfilonenko88.github.io/My-resume/img/photo1.jpg"
     />
-    <meta name="theme-color" content="#1e2939" />
-    <title>Алексей Филоненко — Bitrix-разработчик</title>
+    <meta property="og:image:width" content="640" />
+    <meta property="og:image:height" content="640" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#152033" />
+    <title>Алексей Филоненко — Bitrix / веб-разработчик</title>
 
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
     <link rel="icon" type="image/png" sizes="48x48" href="img/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
       rel="stylesheet"
     />
 
@@ -37,15 +42,32 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Алексей Филоненко",
-        "jobTitle": "Начинающий Bitrix-разработчик",
+        "jobTitle": "Bitrix / веб-разработчик",
         "email": "mailto:aleksey.filonenko15@yandex.ru",
         "telephone": "+7 909 468 86 60",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Краснодар",
+          "addressCountry": "RU"
+        },
         "url": "https://alexfilonenko88.github.io/My-resume/",
         "sameAs": ["https://github.com/alexfilonenko88"],
-        "knowsAbout": ["1С-Битрикс", "PHP", "HTML", "CSS", "JavaScript", "React"],
+        "knowsAbout": [
+          "1С-Битрикс",
+          "PHP",
+          "Python",
+          "Django",
+          "FastAPI",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Git"
+        ],
         "alumniOf": [
           { "@type": "EducationalOrganization", "name": "Academy Fact" },
           { "@type": "EducationalOrganization", "name": "GoIT" },
+          { "@type": "EducationalOrganization", "name": "JavaRush" },
           {
             "@type": "CollegeOrUniversity",
             "name": "Кубанский государственный университет"
@@ -59,15 +81,24 @@
     </script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">К основному содержимому</a>
+
     <div class="main-container">
-      <main class="main-content-section">
+      <main class="main-content-section" id="main-content">
         <header class="about-me-section">
-          <p class="about-me-profession">Начинающий Bitrix-разработчик</p>
+          <p class="about-me-profession">Bitrix / веб-разработчик</p>
           <h1 class="about-me-name">Алексей Филоненко</h1>
           <p class="about-me-description">
-            Верстаю адаптивные страницы и изучаю 1С-Битрикс и PHP. Есть опыт командной работы по
-            Scrum и учебных frontend-проектов на HTML, CSS, JavaScript и React.
+            Делаю сайты на 1С-Битрикс и PHP, параллельно развиваю backend на Python
+            (Django, FastAPI). Есть опыт командной вёрстки по Scrum и учебных
+            fullstack-проектов.
           </p>
+          <div class="about-me-actions">
+            <button type="button" class="btn-print" id="print-resume">
+              Скачать PDF
+            </button>
+            <p class="about-me-meta">Краснодар · удалённо / гибрид</p>
+          </div>
         </header>
 
         <section class="my-projects-section" aria-labelledby="projects-title">
@@ -76,14 +107,67 @@
           <ol class="my-projects-list">
             <li class="my-projects-item">
               <a
+                href="https://github.com/AlexFilonenko88/mcartEducation"
+                class="my-projects-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Учебный сайт на 1С-Битрикс</a
+              >
+              <p class="my-projects-text">
+                Шаблон сайта в <code>local/templates</code>, разделы, личные кабинеты
+                покупателя и продавца, меню и include-области.
+                <span class="my-projects-stack">Bitrix, PHP, HTML</span>
+              </p>
+            </li>
+            <li class="my-projects-item">
+              <a
+                href="https://github.com/AlexFilonenko88/Pet-project-FastAPI-shop-"
+                class="my-projects-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Интернет-магазин FastAPI + Vue</a
+              >
+              <p class="my-projects-text">
+                Pet-проект магазина: API на FastAPI, фронтенд на Vue, Docker и Nginx.
+                <span class="my-projects-stack">Python, FastAPI, Vue, Docker</span>
+              </p>
+            </li>
+            <li class="my-projects-item">
+              <a
+                href="https://github.com/AlexFilonenko88/ecommerce"
+                class="my-projects-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Django e-commerce</a
+              >
+              <p class="my-projects-text">
+                Учебный магазин на Django: приложения, модели и админка.
+                <span class="my-projects-stack">Python, Django</span>
+              </p>
+            </li>
+            <li class="my-projects-item">
+              <a
+                href="https://github.com/AlexFilonenko88/blog_2.0"
+                class="my-projects-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Блог на Django CBV</a
+              >
+              <p class="my-projects-text">
+                Блог с class-based views, шаблонами и структурой приложений.
+                <span class="my-projects-stack">Python, Django</span>
+              </p>
+            </li>
+            <li class="my-projects-item">
+              <a
                 href="https://alexfilonenko88.github.io/goit-markup-hw-08/"
                 class="my-projects-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Индивидуальный проект GoIT</a
+                >Адаптивный лендинг GoIT</a
               >
               <p class="my-projects-text">
-                Адаптивная семантическая вёрстка лендинга.
+                Семантическая адаптивная вёрстка учебного лендинга.
                 <span class="my-projects-stack">HTML5, CSS3</span>
               </p>
             </li>
@@ -93,37 +177,11 @@
                 class="my-projects-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Командный проект GoIT</a
+                >Командный лендинг GoIT</a
               >
               <p class="my-projects-text">
-                Совместная вёрстка, работа в команде и Scrum.
-                <span class="my-projects-stack">HTML5, CSS3</span>
-              </p>
-            </li>
-            <li class="my-projects-item">
-              <a
-                href="https://alexfilonenko88.github.io/dop-practis/"
-                class="my-projects-link"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Дополнительная практика</a
-              >
-              <p class="my-projects-text">
-                Командная вёрстка учебного проекта.
-                <span class="my-projects-stack">HTML5, CSS3</span>
-              </p>
-            </li>
-            <li class="my-projects-item">
-              <a
-                href="https://alexfilonenko88.github.io/My-resume/"
-                class="my-projects-link"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Это резюме</a
-              >
-              <p class="my-projects-text">
-                Одностраничное резюме с адаптивной вёрсткой.
-                <span class="my-projects-stack">HTML5, CSS3</span>
+                Совместная вёрстка и работа по Scrum в учебной команде.
+                <span class="my-projects-stack">HTML5, CSS3, Scrum</span>
               </p>
             </li>
           </ol>
@@ -134,7 +192,40 @@
 
           <div class="my-work-experience-company-block">
             <h3 class="my-work-experience-position">
-              Frontend <span class="my-work-experience-company">Учебные проекты</span>
+              Backend-практика
+              <span class="my-work-experience-company">Pet-проекты · JavaRush</span>
+            </h3>
+            <p class="my-work-experience-period">Август 2026 — настоящее время</p>
+            <ul class="my-work-experience-duties">
+              <li class="my-work-experience-duty">
+                Собираю учебные сервисы на Django и FastAPI: модели, API, Docker-окружение.
+              </li>
+              <li class="my-work-experience-duty">
+                Делаю pet-магазины и блог с разделением frontend/backend.
+              </li>
+            </ul>
+          </div>
+
+          <div class="my-work-experience-company-block">
+            <h3 class="my-work-experience-position">
+              Bitrix-разработка
+              <span class="my-work-experience-company">Academy Fact · mcartEducation</span>
+            </h3>
+            <p class="my-work-experience-period">Сентябрь 2023 — Апрель 2024</p>
+            <ul class="my-work-experience-duties">
+              <li class="my-work-experience-duty">
+                Изучал 1С-Битрикс: структура сайта, шаблоны, компоненты и include-области.
+              </li>
+              <li class="my-work-experience-duty">
+                Собрал учебный проект с кабинетами покупателя/продавца и разделами сайта.
+              </li>
+            </ul>
+          </div>
+
+          <div class="my-work-experience-company-block">
+            <h3 class="my-work-experience-position">
+              Frontend
+              <span class="my-work-experience-company">Учебные проекты GoIT</span>
             </h3>
             <p class="my-work-experience-period">Сентябрь 2021 — Июль 2022</p>
             <ul class="my-work-experience-duties">
@@ -142,7 +233,8 @@
                 Семантическая валидная вёрстка личного и командного проектов с адаптивом.
               </li>
               <li class="my-work-experience-duty">
-                В командном проекте выполнял роль начинающего Scrum-мастера.
+                В командном проекте выполнял роль начинающего Scrum-мастера: доска задач,
+                ежедневные синки, ретро.
               </li>
             </ul>
           </div>
@@ -152,16 +244,22 @@
           <h2 class="main-content-title" id="education-title">Образование</h2>
 
           <div class="my-education-item">
+            <h3 class="my-education-university">JavaRush</h3>
+            <p class="my-education-work">Python Full Stack</p>
+            <p class="my-education-period">Август 2026 — настоящее время</p>
+            <p class="my-education-note">Django, FastAPI, REST API, Docker</p>
+          </div>
+          <div class="my-education-item">
             <h3 class="my-education-university">Academy Fact</h3>
-            <p class="my-education-work">Начинающий Bitrix-разработчик</p>
+            <p class="my-education-work">Bitrix-разработчик</p>
             <p class="my-education-period">Сентябрь 2023 — Январь 2024</p>
-            <p class="my-education-note">Изучение фреймворка 1С-Битрикс</p>
+            <p class="my-education-note">Фреймворк 1С-Битрикс, PHP, шаблоны и компоненты</p>
           </div>
           <div class="my-education-item">
             <h3 class="my-education-university">GoIT</h3>
             <p class="my-education-work">Junior Frontend</p>
             <p class="my-education-period">Сентябрь 2021 — Июль 2022</p>
-            <p class="my-education-note">Начальные знания JavaScript и React</p>
+            <p class="my-education-note">HTML, CSS, JavaScript, основы React</p>
           </div>
           <div class="my-education-item">
             <h3 class="my-education-university">Кубанский государственный университет</h3>
@@ -169,7 +267,9 @@
             <p class="my-education-period">Сентябрь 2013 — Июнь 2015</p>
           </div>
           <div class="my-education-item">
-            <h3 class="my-education-university">Кубанский государственный технологический университет</h3>
+            <h3 class="my-education-university">
+              Кубанский государственный технологический университет
+            </h3>
             <p class="my-education-work">Экономика и управление</p>
             <p class="my-education-period">Сентябрь 2006 — Июнь 2012</p>
           </div>
@@ -183,11 +283,21 @@
           width="320"
           height="320"
           alt="Фотография Алексея Филоненко"
+          fetchpriority="high"
+          decoding="async"
         />
 
         <section class="contacts-section" aria-labelledby="contacts-title">
           <h2 class="sidebar-title" id="contacts-title">Контакты</h2>
           <address class="contacts-list">
+            <p class="contacts-row">
+              <span class="contacts-section-type">Город:</span>
+              <span class="contacts-section-plain">Краснодар</span>
+            </p>
+            <p class="contacts-row">
+              <span class="contacts-section-type">Формат:</span>
+              <span class="contacts-section-plain">удалённо / гибрид</span>
+            </p>
             <p class="contacts-row">
               <span class="contacts-section-type">Т:</span>
               <a class="contacts-section-type-link" href="tel:+79094688660">+7 909 468 86 60</a>
@@ -214,28 +324,43 @@
         <section class="tech-skills-section" aria-labelledby="tech-title">
           <h2 class="sidebar-title" id="tech-title">Навыки</h2>
           <ul class="tech-skills-list">
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Bitrix</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">1С-Битрикс</span></li>
             <li class="tech-skills-item"><span class="tech-skills-item-text">PHP</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">HTML5</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">CSS3</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">Python</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">Django</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">FastAPI</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">HTML5 / CSS3</span></li>
             <li class="tech-skills-item"><span class="tech-skills-item-text">JavaScript</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">React</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Git</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Trello</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Scrum</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">React / Vue</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">Git / Docker</span></li>
+            <li class="tech-skills-item"><span class="tech-skills-item-text">Scrum / Trello</span></li>
           </ul>
         </section>
 
         <section class="tech-skills-section" aria-labelledby="soft-title">
-          <h2 class="sidebar-title" id="soft-title">Личные качества</h2>
+          <h2 class="sidebar-title" id="soft-title">Как работаю</h2>
           <ul class="tech-skills-list">
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Командная работа</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Пунктуальность</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Организованность</span></li>
-            <li class="tech-skills-item"><span class="tech-skills-item-text">Ответственность</span></li>
+            <li class="tech-skills-item">
+              <span class="tech-skills-item-text">Разбор ТЗ и оценка задач</span>
+            </li>
+            <li class="tech-skills-item">
+              <span class="tech-skills-item-text">Git-workflow и code review</span>
+            </li>
+            <li class="tech-skills-item">
+              <span class="tech-skills-item-text">Scrum: синки, доска, ретро</span>
+            </li>
+            <li class="tech-skills-item">
+              <span class="tech-skills-item-text">Самостоятельная доводка до результата</span>
+            </li>
           </ul>
         </section>
       </aside>
     </div>
+
+    <script>
+      document.getElementById('print-resume').addEventListener('click', function () {
+        window.print();
+      });
+    </script>
   </body>
 </html>
